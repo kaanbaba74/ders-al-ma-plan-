@@ -8,9 +8,7 @@
 
 Bir diğer önemli kontrol noktası, yapay zekânın çalışma ve mola sürelerini toplarken hata yapabilmesidir. Bu çalışmada hafta içi ve hafta sonu süreleri ayrıca hesaplanmış, toplam süre ile net çalışma süresi birbirinden ayrılmıştır.
 
-**Kendi deneyimimden örnek:**  
-[Buraya Gemini veya ChatGPT denemesinde gerçekten karşılaştığın bir sorunu yaz.]
-
+ 
 ## 2. Yapay Zekânın Avantajları
 
 - Kısa sürede farklı çalışma planı taslakları oluşturabilir.
@@ -37,7 +35,5 @@ Bu çalışma, etkili prompt hazırlamanın yapay zekâdan alınan sonucun nitel
 
 ## 5. Öğrencinin Son Notları
 
-- En faydalı bulduğum prompt geliştirmesi: [Doldurulacak]
-- İki araç arasındaki en belirgin fark: [Gerçek denemeden sonra doldurulacak]
-- Nihai planda kendim değiştirdiğim noktalar: [Doldurulacak]
-- Bir sonraki denemede geliştireceğim nokta: [Doldurulacak]
+- İki araç arasındaki en belirgin fark: birisi gerçekten kodu görsel şeklinde bile verirken biriside promtu çok iyi veriyor
+- Nihai planda kendim değiştirdiğim noktalar: üste üste sorular soramadan tek seferde yeniden sayfa açarak promtu atmam
